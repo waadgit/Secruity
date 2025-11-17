@@ -1,0 +1,31 @@
+body{
+    font-family: "Eczar", serif;
+    font-optical-sizing: auto;
+}
+img{
+    width:300px;
+    height: 200px;
+}
+section{
+    background-image: url(../images/R\ \(2\).jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    height: 80vh;
+    text-align: center;
+    color: white;
+   
+}
+.over-lay{
+    position: relative;
+    top: 0; bottom: 0;
+    left: 0; right: 0;
+    background-color: rgba(0, 0, 0, 0.267);
+}
+
+.text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate( -50% ,-50%);
+}

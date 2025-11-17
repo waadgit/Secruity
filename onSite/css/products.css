@@ -1,0 +1,36 @@
+
+body{
+    font-family: "Eczar", serif;
+    font-optical-sizing: auto;
+}
+img{
+    width:300px;
+    height: 200px;
+}
+.main{
+    background-color: rgb(244, 255, 251);
+    height: auto;
+}
+section{
+    background-image: url(../images/products-background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    height: 80vh;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    position: relative;
+
+   
+}
+
+ 
+ 
+ 
+.text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate( -50% ,-50%);
+}
+

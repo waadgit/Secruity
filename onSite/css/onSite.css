@@ -1,0 +1,51 @@
+body{
+    font-family: "Eczar", serif;
+    font-optical-sizing: auto;
+}
+img{
+    width:300px;
+    height: 200px;
+}
+.text{
+    align-self: center;
+}
+.home{
+    height: auto;
+}
+.products{
+    background-color: #A7E6FF;
+    height: 60vh;
+}
+.log-in{
+    height: auto;
+    padding: 10px;
+    margin-top: 20px ;
+}
+.navbar{
+    background-color:#3ABEF9;
+}
+footer{
+    height: 30vh;
+    background-color: rgb(8, 8, 100);
+    color: beige;
+}
+/* .hero{
+    background-image: linear-gradient(to right, rgb(160, 213, 229) 40%,white);
+    height:90vh;
+}
+.log-in{
+    background-image: linear-gradient(to right, rgb(160, 213, 229) ,white 40%);
+    height:60vh;
+}
+.hero-text{
+    height: 30vh ;
+}
+i{
+    width:50px;
+    height:50px;
+    text-align: center;
+     
+}
+img{
+    width: 100%
+} */
